@@ -61,4 +61,24 @@ git clone url
 Pour qu'il recupère le travail des autres:
 git pull
 
+//////////////////////////////////////////////////////////////////////////
+git fetch --all --prune 
+récupère toutes les branches distantes (en ligne)
 
+git branch -a 
+affiche toutes les branches
+Pour les branches en local en blanc et les branches distantes en rouge
+
+git pull --rebase origin main
+recupère les modifications de github en ligne
+
+git merge --abort
+annule les merges bloqués
+Si une alerte d'erreur s'affiche on passe à la commande
+it merge --quit
+
+git pull origin feature04
+permet de mettre une branche à jour
+
+git fetch origin 
+recupère la branche en ligne
