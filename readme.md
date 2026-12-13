@@ -54,5 +54,11 @@ git pull
 Pour retirer un fichier de la preparation:
 git restore --stagd fichier
 
+/////////////////////////////////////////////////////////////////////////////
+Si une autre personne rejoint le projet:
+Il doit doit d'abord cloner leprojet sur sa machine
+git clone url
+Pour qu'il recupère le travail des autres:
+git pull
 
 
