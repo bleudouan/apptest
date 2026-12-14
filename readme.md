@@ -81,4 +81,4 @@ git pull origin feature04
 permet de mettre une branche à jour
 
 git fetch origin 
-recupère la branche en ligne
+recupère la branche en ligne (github)
